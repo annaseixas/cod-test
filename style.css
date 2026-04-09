@@ -1,0 +1,42 @@
+@charset "UTF-8";
+
+body{
+    background-color: antiquewhite;
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: palevioletred;
+    background-color: peachpuff;
+    text-align: center;
+}
+
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: palevioletred;
+}
+
+h3{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: palevioletred;
+}
+
+hr{
+    border: none;
+    border-top: 2px solid palevioletred;
+}
+
+ul{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: palevioletred;
+}
+
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: palevioletred;
+}
+
+footer{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: pink;
+}
